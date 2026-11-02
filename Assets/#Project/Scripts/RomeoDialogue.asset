@@ -12,6 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7bd85a68b5e7d174d91a36a0ea860c96, type: 3}
   m_Name: RomeoDialogue
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
-  speakerName: Romeo
-  lines: []
+  speakerName:
+  - Penny
+  - Romeo
+  - Penny
+  lines:
+  - Bonjour
+  - Bien le bonjour
+  - Je peux vous conseiller quelque chose?
   speakerSprite: {fileID: 3804251187023966672, guid: 66c8811f6c65a1c44a67dfbef2b3f7b7, type: 3}
