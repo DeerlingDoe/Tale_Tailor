@@ -27,7 +27,7 @@ public class Dialogue : MonoBehaviour
      
     }
 
-    public void runDialogue()
+    public void RunDialogue()
     {
         if(step >= speaker.Length)
         {

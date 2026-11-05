@@ -609,6 +609,39 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &585765484
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 585765485}
+  m_Layer: 0
+  m_Name: Romeo
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &585765485
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 585765484}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 244.22163, y: 278.23413, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 830441839}
+  - {fileID: 1017377170}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &587191140
 GameObject:
   m_ObjectHideFlags: 0
@@ -692,9 +725,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 830441837}
+      - m_Target: {fileID: 11500000, guid: 7fa9f5c513748374da85a0d0d8756fe8, type: 3}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: runDialogue
+        m_MethodName: 
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -826,18 +859,65 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &830441834 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3804251187023966672, guid: 66c8811f6c65a1c44a67dfbef2b3f7b7, type: 3}
+--- !u!4 &830441839 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3978693855723702244, guid: 66c8811f6c65a1c44a67dfbef2b3f7b7, type: 3}
   m_PrefabInstance: {fileID: 2084994907}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &830441837
+--- !u!1 &1017377169
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1017377170}
+  - component: {fileID: 1017377171}
+  - component: {fileID: 1017377172}
+  m_Layer: 0
+  m_Name: dialogueHandler
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1017377170
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1017377169}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -244.2581, y: -279.2589, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 585765485}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1017377171
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 830441834}
+  m_GameObject: {fileID: 1017377169}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8591798cfb5073e4b93ad41d30973cfc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  conversation:
+  - {fileID: 11400000, guid: f374ab5e1e43da145a999b2984dadd37, type: 2}
+--- !u!114 &1017377172
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1017377169}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7fa9f5c513748374da85a0d0d8756fe8, type: 3}
@@ -847,15 +927,11 @@ MonoBehaviour:
   speakerText: {fileID: 182682513}
   dialogueText: {fileID: 94332050}
   speaker:
+  - Mary
   - Penny
-  - Romeo
-  - Penny
-  - Romeo
   dialogueWords:
+  - Hello
   - Bonjour
-  - Bien le bonjour
-  - Je peux vous conseiller qqch?
-  - Oui, je cherche un livre pour ma femme.
 --- !u!1 &1060117833
 GameObject:
   m_ObjectHideFlags: 0
@@ -1438,7 +1514,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 585765485}
     m_Modifications:
     - target: {fileID: 3804251187023966672, guid: 66c8811f6c65a1c44a67dfbef2b3f7b7, type: 3}
       propertyPath: m_Name
@@ -1446,11 +1522,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3978693855723702244, guid: 66c8811f6c65a1c44a67dfbef2b3f7b7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.036470532
+      value: -244.2581
       objectReference: {fileID: 0}
     - target: {fileID: 3978693855723702244, guid: 66c8811f6c65a1c44a67dfbef2b3f7b7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.0247235
+      value: -279.25885
       objectReference: {fileID: 0}
     - target: {fileID: 3978693855723702244, guid: 66c8811f6c65a1c44a67dfbef2b3f7b7, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1462,15 +1538,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3978693855723702244, guid: 66c8811f6c65a1c44a67dfbef2b3f7b7, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 3978693855723702244, guid: 66c8811f6c65a1c44a67dfbef2b3f7b7, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 3978693855723702244, guid: 66c8811f6c65a1c44a67dfbef2b3f7b7, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 3978693855723702244, guid: 66c8811f6c65a1c44a67dfbef2b3f7b7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -1487,11 +1563,52 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3804251187023966672, guid: 66c8811f6c65a1c44a67dfbef2b3f7b7, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 830441837}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 66c8811f6c65a1c44a67dfbef2b3f7b7, type: 3}
+--- !u!1 &2123746299
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2123746301}
+  - component: {fileID: 2123746300}
+  m_Layer: 0
+  m_Name: DialogueManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2123746300
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2123746299}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44a02514233eb6042becfe1230dad864, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AdvancedDialogueManager
+--- !u!4 &2123746301
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2123746299}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.03647, y: -1.02478, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1499,7 +1616,8 @@ SceneRoots:
   - {fileID: 519420032}
   - {fileID: 619394802}
   - {fileID: 1090703404}
-  - {fileID: 2084994907}
   - {fileID: 474066399}
   - {fileID: 1060117837}
   - {fileID: 1200179488}
+  - {fileID: 585765485}
+  - {fileID: 2123746301}
