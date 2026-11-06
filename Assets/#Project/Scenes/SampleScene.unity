@@ -290,7 +290,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -12.5709, y: -7.6904}
+  m_AnchoredPosition: {x: -12.570923, y: -7.690399}
   m_SizeDelta: {x: -51.2565, y: -1.3808}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &182682513
@@ -725,9 +725,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 11500000, guid: 7fa9f5c513748374da85a0d0d8756fe8, type: 3}
-        m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: 
+      - m_Target: {fileID: 1017377171}
+        m_TargetAssemblyTypeName: NPCDialogue, Assembly-CSharp
+        m_MethodName: RunDialogue
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -874,7 +874,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1017377170}
   - component: {fileID: 1017377171}
-  - component: {fileID: 1017377172}
   m_Layer: 0
   m_Name: dialogueHandler
   m_TagString: Untagged
@@ -904,34 +903,13 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1017377169}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8591798cfb5073e4b93ad41d30973cfc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
   conversation:
   - {fileID: 11400000, guid: f374ab5e1e43da145a999b2984dadd37, type: 2}
---- !u!114 &1017377172
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1017377169}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7fa9f5c513748374da85a0d0d8756fe8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
-  dialogueCanvas: {fileID: 1060117833}
-  speakerText: {fileID: 182682513}
-  dialogueText: {fileID: 94332050}
-  speaker:
-  - Mary
-  - Penny
-  dialogueWords:
-  - Hello
-  - Bonjour
 --- !u!1 &1060117833
 GameObject:
   m_ObjectHideFlags: 0
@@ -945,7 +923,7 @@ GameObject:
   - component: {fileID: 1060117835}
   - component: {fileID: 1060117834}
   m_Layer: 5
-  m_Name: Canvas
+  m_Name: DialogueCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1522,11 +1500,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3978693855723702244, guid: 66c8811f6c65a1c44a67dfbef2b3f7b7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -244.2581
+      value: -244
       objectReference: {fileID: 0}
     - target: {fileID: 3978693855723702244, guid: 66c8811f6c65a1c44a67dfbef2b3f7b7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -279.25885
+      value: -279
       objectReference: {fileID: 0}
     - target: {fileID: 3978693855723702244, guid: 66c8811f6c65a1c44a67dfbef2b3f7b7, type: 3}
       propertyPath: m_LocalPosition.z

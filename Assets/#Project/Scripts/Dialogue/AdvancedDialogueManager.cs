@@ -8,6 +8,10 @@ public class AdvancedDialogueManager : MonoBehaviour
 {
 
     private AdvancedDialogueSO currentConversation;
+
+    private DialogueActors currentActor;
+
+    private Button dialogueButton;
     private int stepNum;
     
     private bool dialogueActivated;
@@ -29,12 +33,15 @@ public class AdvancedDialogueManager : MonoBehaviour
         dialogueCanvas = GameObject.Find("DialogueCanvas");
         actor = GameObject.Find("NameText").GetComponent<TMP_Text>();
         dialogueText = GameObject.Find("DialogueText").GetComponent<TMP_Text>();
+        dialogueButton = GameObject.Find("DialogueButton").GetComponent<Button>();
+
         
     }
 
     // Update is called once per frame
     void Update()
     {
+        
         if(dialogueActivated)
         {
             if(stepNum >= currentConversation.actors.Length)

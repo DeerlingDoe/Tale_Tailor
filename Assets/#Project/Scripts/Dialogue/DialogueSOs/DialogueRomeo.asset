@@ -12,7 +12,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7edbd27beb54fe04ba3266fdb65854fb, type: 3}
   m_Name: DialogueRomeo
   m_EditorClassIdentifier: Assembly-CSharp::AdvancedDialogueSO
-  actors: 0300000000000000
+  actors: 0300000000000000030000000000000003000000000000000300000000000000030000000000000003000000
   dialogue:
-  - Bonjour, comment puis-je vous aider?
-  - Bonjour, je cherche un livre pour ma femme.
+  - Bonjour, comment est-ce que je peux vous aider?
+  - Bonjour, je cherche un livre pour ma femme. Elle arrive au bout de la liste de
+    livres qu'elle devait encore lire!
+  - Une avide liseuse, dans ce cas!
+  - "Oh oui! 25 ann\xE9es de mariage, et je ne l'ai jamais vu sans un livre sur sa
+    table de chevet!"
+  - "C'est pour \xE7a que je suis l\xE0! Quel genre de livre votre femme aime-t-elle
+    lire?"
+  - "Elle aime quand une histoire explore les \xE9motions des personnages."
+  - "Des \xE9motions en particulier?"
+  - "Le dernier livre qu'elle a lu lui a donn\xE9 le sourire\u2026et les yeux un
+    peu humides aussi."
+  - "Oh, vous a-t-elle parl\xE9 de ce dernier livre?"
+  - "Elle a parl\xE9 d'une petite ville, et de traverser les obstacles ensemble."
+  - "J'ai une id\xE9e qui pourrait vous convenir!"
