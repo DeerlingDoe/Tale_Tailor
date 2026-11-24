@@ -3,6 +3,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using UnityEngine.InputSystem;
+using UnityEngine.Events;
 
 public class AdvancedDialogueManager : MonoBehaviour
 {
@@ -22,13 +23,13 @@ public class AdvancedDialogueManager : MonoBehaviour
     private TMP_Text actor;
     private TMP_Text dialogueText;
 
-
+    public UnityEvent onDialogEnd;
 
 
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public void Initialize()
     {
         dialogueCanvas = GameObject.Find("DialogueCanvas");
         actor = GameObject.Find("NameText").GetComponent<TMP_Text>();
@@ -47,6 +48,7 @@ public class AdvancedDialogueManager : MonoBehaviour
             if(stepNum >= currentConversation.actors.Length)
             {
                 TurnOffDialogue();
+                onDialogEnd?.Invoke();
             }
             else
             {

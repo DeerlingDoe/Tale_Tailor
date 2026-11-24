@@ -18,7 +18,14 @@ public class BookStoreManager : MonoBehaviour
     void Start()
     {
         advanceDialogueManager =  GameObject.Find("DialogueManager").GetComponent<AdvancedDialogueManager>();
+        advanceDialogueManager.Initialize();
+        advanceDialogueManager.onDialogEnd.AddListener(DialogueOver);
         InstanciatePrefabs();
+        LoadNextDialog();
+    }
+
+    void DialogueOver()
+    {
         LoadNextDialog();
     }
 
@@ -41,7 +48,7 @@ public class BookStoreManager : MonoBehaviour
         nPCDialogue.advanceDialogueManager = advanceDialogueManager;
         dialogButton.onClick.RemoveAllListeners();
         dialogButton.onClick.AddListener(nPCDialogue.RunDialogue);
-        
+        nPCDialogue.RunDialogue();
     }
 
 }
