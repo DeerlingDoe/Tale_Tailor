@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class CategoriesPage : MonoBehaviour
 {
-    [SerializeField] private Transform container; // L'objet empty sur lequel j'ai mis le grid layout
+    [SerializeField] private RectTransform container; // L'objet empty sur lequel j'ai mis le grid layout
 
     [SerializeField] private CategoryButtonUI buttonPrefab;
 
