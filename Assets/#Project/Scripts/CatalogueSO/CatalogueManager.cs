@@ -48,6 +48,7 @@ public class CatalogueManager : MonoBehaviour
 
     public void OpenCatalogue()
     {
+        Debug.Log("OpenCatalogue appelé!");
         catalogueRoot.SetActive(true);
         history.Clear();
         currentPage = null;

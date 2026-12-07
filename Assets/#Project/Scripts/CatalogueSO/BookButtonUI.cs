@@ -9,8 +9,8 @@ using Unity.VisualScripting;
 [RequireComponent(typeof(Button))]
 public class BookButtonUI : MonoBehaviour
 {
-    private Image coverImage;
-    private TMP_Text titleText;
+    [SerializeField] private Image coverImage;
+    [SerializeField] private TMP_Text titleText;
 
     public void Setup(BookDataSO book, Action<BookDataSO> onClick)
     {
