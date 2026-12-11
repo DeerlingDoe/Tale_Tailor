@@ -12,6 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 077531d1d8282bb48860b159342b8061, type: 3}
   m_Name: RomanceBook1
   m_EditorClassIdentifier: Assembly-CSharp::BookDataSO
-  title: Au fil de l'eau
+  title: Au fil du temps
   cover: {fileID: 3843231544584785974, guid: 265c33f0ccecb2a4a86687752310d1bf, type: 3}
-  summary: "Deux \xE2mes se rencontrent."
+  summary: "Ils ont connu les premiers regards, les promesses murmur\xE9es, les \xE9clats
+    de rire et les silences complices. Ils ont construit une famille, travers\xE9
+    les ann\xE9es, connu les joies immenses et les \xE9preuves qui auraient pu les
+    s\xE9parer.\n\nLa vie ne les a pas \xE9pargn\xE9s. Elle leur a appris que l\u2019amour
+    n\u2019est pas toujours fait de grands gestes, mais aussi de patience, de pardon,
+    de petites attentions et de cette pr\xE9sence fid\xE8le qui dit simplement :
+    je suis l\xE0.\n\nAujourd\u2019hui, les ann\xE9es ont laiss\xE9 leurs traces
+    sur leurs visages et dans leurs souvenirs. Mais lorsqu\u2019ils se regardent,
+    ils retrouvent encore ceux qu\u2019ils \xE9taient au premier jour.\n\nCar apr\xE8s
+    une vie enti\xE8re pass\xE9e c\xF4te \xE0 c\xF4te, une question demeure : qu\u2019est-ce
+    qui fait qu\u2019un amour dure quand tout le reste change ?\n\nUne histoire tendre
+    et profond\xE9ment humaine sur le temps qui passe, les \xE9preuves qui rapprochent,
+    et cet amour discret qui, jour apr\xE8s jour, devient une vie enti\xE8re."

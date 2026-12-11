@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ActorSO
   actorName: Romeo
   actorPortrait: {fileID: -7841412560015154496, guid: 23c5c83459cc9644ea57bfc4942090c4, type: 3}
+  correctBook: {fileID: 11400000, guid: 16e1f90a75c058f42ad0b360ea2894ac, type: 2}

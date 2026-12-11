@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 077531d1d8282bb48860b159342b8061, type: 3}
+  m_Name: FantasyBook2
+  m_EditorClassIdentifier: Assembly-CSharp::BookDataSO
+  title: Des dieux et des Hommes
+  cover: {fileID: 3843231544584785974, guid: 265c33f0ccecb2a4a86687752310d1bf, type: 3}
+  summary: "Le pro\xE7\xE8s du mill\xE9naire. Loki compar\xE2it devant le tribunal
+    des Dieux pour avoir engendrer une descendance impie avec la J\xF6tunn Angrboda.
+    De leur union sont n\xE9s les \xEAtres qui am\xE8neront Ragnar\xF6k et provoquera
+    la fin des mondes tels qu'ils sont connus.\n\nQuelles armes Loki pourrait-il
+    employer pour convaincre le jury d\xE9j\xE0 convaincu de ses p\xEAch\xE9s? Comment
+    prouver que ses enfants sont des \xEAtres normaux qui n'aspirent qu'\xE0 une
+    vie loin des drames de la cour?\n\nComment pourrait-il s'assurer qu'ils ne finissent
+    pas entre les mains des Ases et ne deviennent les \xEAtres de chaos qu'ils redoutent
+    tant?"

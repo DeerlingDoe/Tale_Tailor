@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 077531d1d8282bb48860b159342b8061, type: 3}
+  m_Name: RomanceBook2
+  m_EditorClassIdentifier: Assembly-CSharp::BookDataSO
+  title: Au bord de l'eau
+  cover: {fileID: 3843231544584785974, guid: 265c33f0ccecb2a4a86687752310d1bf, type: 3}
+  summary: "Lorsque Cassie revient dans le petit village c\xF4tier o\xF9 elle a grandi,
+    elle pensait n'y rester que le temps d'un \xE9t\xE9. Entre les embruns, les souvenirs
+    d'enfance et la vieille maison familiale \xE0 remettre en \xE9tat, elle retrouve
+    une vie qu'elle croyait avoir laiss\xE9e derri\xE8re elle.\n\nElle retrouve aussi
+    Toby.\n\nAutrefois ins\xE9parables, ils se sont quitt\xE9s sans vraiment se dire
+    au revoir. Aujourd'hui, les ann\xE9es ont pass\xE9, leurs chemins ont chang\xE9\u2026
+    mais certaines choses semblent \xEAtre rest\xE9es exactement l\xE0 o\xF9 ils
+    les avaient laiss\xE9es.\n\nAu fil des journ\xE9es pass\xE9es au bord de l'eau,
+    entre promenades sur la plage et soir\xE9es qui s'\xE9ternisent, Clara commence
+    \xE0 se demander si l'on peut vraiment tourner la page lorsque le pass\xE9 nous
+    attend encore au m\xEAme endroit.\n\nParfois, il suffit d'une rencontre pour
+    comprendre que certaines histoires m\xE9ritent peut-\xEAtre une seconde chance."

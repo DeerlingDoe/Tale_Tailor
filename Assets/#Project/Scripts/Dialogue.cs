@@ -21,11 +21,7 @@ public class Dialogue : MonoBehaviour
 
     private int step;
 
-    // Update is called once per frame
-    void Update()
-    {
-     
-    }
+    
 
     public void RunDialogue()
     {

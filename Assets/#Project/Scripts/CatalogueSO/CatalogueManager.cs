@@ -32,7 +32,10 @@ public class CatalogueManager : MonoBehaviour
 
     private void Awake()
     {
-        openButton.onClick.AddListener(OpenCatalogue);
+        if (openButton != null) {
+            openButton.onClick.AddListener(OpenCatalogue); 
+            }
+            
         backButton.onClick.AddListener(GoBack);
 
         categoriesPage.Init(this);
