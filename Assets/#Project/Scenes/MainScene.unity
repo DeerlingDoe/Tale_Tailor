@@ -464,6 +464,7 @@ GameObject:
   - component: {fileID: 245268630}
   - component: {fileID: 245268629}
   - component: {fileID: 245268631}
+  - component: {fileID: 245268632}
   m_Layer: 0
   m_Name: EmptyManager
   m_TagString: Untagged
@@ -523,6 +524,22 @@ MonoBehaviour:
   - {fileID: 8256386095358812268, guid: 4a073d7a4a827544e921c97a5417aa65, type: 3}
   - {fileID: 5724553277264875680, guid: 80943e5c816e05d4c80c56082b88a481, type: 3}
   dialogButton: {fileID: 587191142}
+--- !u!114 &245268632
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 245268628}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f45b8c49cf4bb7843bbb6f8ee64e5af7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EndingManager
+  actor: {fileID: 11400000, guid: 68a945b08ba65e84ab6acf4c8e89fdfc, type: 2}
+  catalogue: {fileID: 245268629}
+  correctScene: WinScene
+  incorrectScene: FailScene
 --- !u!1 &375888357
 GameObject:
   m_ObjectHideFlags: 0

@@ -45,7 +45,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
   conversation:
-  - {fileID: 0}
+  - {fileID: 11400000, guid: 95ccce9189a7a134e8f4f12778a98b2c, type: 2}
   advanceDialogueManager: {fileID: 0}
 --- !u!1 &1631221116372486766
 GameObject:
