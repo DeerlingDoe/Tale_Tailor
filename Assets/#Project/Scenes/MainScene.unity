@@ -487,6 +487,7 @@ MonoBehaviour:
   categories:
   - {fileID: 11400000, guid: 67d1ff80dcf23b14a965fd65d96830ab, type: 2}
   - {fileID: 11400000, guid: 500c63a8a82f78140bbfec963d1706ce, type: 2}
+  - {fileID: 11400000, guid: e4f0e7e9cb9dbab4e97fc53198248910, type: 2}
   catalogueRoot: {fileID: 1564271278}
   openButton: {fileID: 1539088903}
   backButton: {fileID: 627892559}
@@ -3172,8 +3173,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 50
-  m_fontSizeBase: 50
+  m_fontSize: 45
+  m_fontSizeBase: 45
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18

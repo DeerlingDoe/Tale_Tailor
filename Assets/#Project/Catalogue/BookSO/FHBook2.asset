@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 077531d1d8282bb48860b159342b8061, type: 3}
+  m_Name: FHBook2
+  m_EditorClassIdentifier: Assembly-CSharp::BookDataSO
+  title: L'apothicaire de la reine
+  cover: {fileID: 3843231544584785974, guid: 265c33f0ccecb2a4a86687752310d1bf, type: 3}
+  summary: "rets s\u2019ach\xE8tent \xE0 prix d\u2019or et o\xF9 les apparences sont
+    les meilleures des armes.\n\n\xC0 mesure que les victimes s\u2019accumulent,
+    l\u2019enqu\xEAte r\xE9v\xE8le un r\xE9seau inqui\xE9tant, m\xEAlant aristocrates,
+    devineresses, apothicaires et personnages de l\u2019ombre. Mais dans une cour
+    o\xF9 chacun a quelque chose \xE0 cacher, jusqu\u2019o\xF9 peut-on faire confiance
+    \xE0 ceux qui pr\xE9tendent chercher la v\xE9rit\xE9 ?\n\nInspir\xE9e du c\xE9l\xE8bre
+    scandale des poisons qui \xE9branla le r\xE8gne de Louis XIV, cette fiction historique
+    plonge au c\u0153ur d\u2019une affaire o\xF9 superstition, ambition et crime
+    se confondent.\n\nCar certains secrets sont si dangereux que m\xEAme le Roi ne
+    peut se permettre de les conna\xEEtre."
